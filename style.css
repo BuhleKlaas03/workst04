@@ -1,0 +1,57 @@
+#enter{
+    background-color: lightgray;
+    font-size: 25px;
+    width: 410px;
+    height: 40px;
+}
+button{
+    background-color: black;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 30px;
+    color: yellow;
+}
+.b{
+    width: 100px;
+}
+.operator{
+    width: 100px;
+    background-color: blue;
+    color: white;
+}
+#ac{
+    color: navy;
+    background-color: black;
+    width: 100px;
+}
+#de{
+    color: red;
+    background-color: black;
+    width: 100px;
+}
+.eq{
+    background-color: blue;
+    color: white;
+    width: 205px;
+}
+table{
+    background-color: black;
+    border: 3px solid black;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    margin: auto;
+    padding: 6px 6px;
+}
+tr,td{
+    border: none;
+}
+h1{
+    background-color: black;
+    border-top-right-radius: 12px;
+    border-top-left-radius: 12px;
+    color: white;
+    text-transform: uppercase;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 6px 4px;
+    margin-bottom: 0;
+}

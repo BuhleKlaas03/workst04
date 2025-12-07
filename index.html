@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build a calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <table border="1">
+        <caption><h1>Simple calculator</h1></caption>
+        <tr>
+            <td colspan="4"><input type="text" id="enter"></td>
+        </tr>
+        <tr>
+            <td><button id="ac" onclick="ac()">AC</button></td>
+            <td><button class="operator" id="%" onclick="show('%')">%</button></td>
+            <td><button class="operator" id="." onclick="show('.')">.</button></td>
+            <td><button class="operator" id="/" onclick="show('/')">/</button></td>
+        </tr>
+        <tr>
+            <td><button class="b" id="9" onclick="show('9')">9</button></td>
+            <td><button class="b" id="8" onclick="show('8')">8</button></td>
+            <td><button class="b" id="7" onclick="show('7')">7</button></td>
+            <td><button class="operator" id="*" onclick="show('*')">*</button></td>
+        </tr>
+        <tr>
+            <td><button class="b" id="6" onclick="show('6')">6</button></td>
+            <td><button class="b" id="5" onclick="show('5')">5</button></td>
+            <td><button class="b" id="4" onclick="show('4')">4</button></td>
+            <td><button class="operator" id="+" onclick="show('+')">+</button></td>
+        </tr>
+        <tr>
+            <td><button class="b" id="1" onclick="show('1')">1</button></td>
+            <td><button class="b" id="2" onclick="show('2')">2</button></td>
+            <td><button class="b" id="3" onclick="show('3')">3</button></td>
+            <td><button class="operator"  onclick="show('-')">-</button></td>
+        </tr>
+        <tr>
+            <td><button class="b" id="0" onclick="show('0')">0</button></td>
+            <td><button class="b" id="00" onclick="show('00')">00</button></td>
+            <td colspan="2"><button class="eq" id="=" onclick="calc()">=</button></td>
+        </tr>
+    </table>
+</body>
+<script src="script.js" defer></script>
+</html>
